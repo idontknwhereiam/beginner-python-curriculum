@@ -2,7 +2,11 @@
 # Ask the user to enter their height in centimeters.
 # Print "Tall" if the height is greater than 170, otherwise print "Short".
 
-
+height = int(input("enter your height in cm: "))
+if height > 170:
+    print("tall")
+else: 
+    print("short")
 
 # Problem 2
 # Ask the user for their age.
@@ -16,6 +20,16 @@
 # print "FizzBuzz" if divisible by both 3 and 5,
 # otherwise print the number itself.
 
+num = int(input("enter a number: "))
+
+if num % 3 == 0 and num % 5 == 0:
+    print("fizzbuz")
+elif num % 3 == 0:
+    print("fizz")
+elif num % 5 == 0:
+    print("buzz")
+else:
+    print(num)
 
 
 # Problem 4
